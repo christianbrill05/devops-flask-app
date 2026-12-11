@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def say_hello():
-    return '<p>Welcome! I am a Flask app!</p><p><a href="/about">About</a></p><p><a href="/contact">Contact</a></p>'
+    return '<p>Welcome! I am a Flask app!</p><p><a href="/about">About</a> | <a href="https://www.python.org">Python</a> | <a href="/contact">Contact</a></p>'
 
 
 @app.route("/about")
